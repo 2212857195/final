@@ -1,0 +1,85 @@
+/* src/pages/public/sections/FeaturedProjectsSection.css */
+
+/* --- الحاوية الرئيسية --- */
+.featured-projects-container {
+    /* 1. الطول الثابت والخلفية الزرقاء */
+    height: 100vh; 
+    background-color: #B7DDFF; /* نفس اللون الأزرق السابق */
+    
+    position: relative; /* مهم للتموضع الداخلي */
+    overflow: hidden; /* لمنع أي تمرير زائد */
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 50px;
+}
+
+.main-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    padding: 40px 0 20px 0;
+    color: #333;
+    z-index: 10;
+}
+
+/* --- رابر عرض المشاريع --- */
+.projects-display-wrapper {
+    /* يجب أن يملأ المساحة المتبقية */
+    flex-grow: 1; 
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- الشريحة/الـ Slide لكل مشروع (الذي سيتم تبديله بالسكرول) --- */
+.project-slide {
+    position: absolute; /* مهم لتراكب المشاريع فوق بعضها عند الحركة */
+    width: 80%;
+    height: 80%;
+    max-width: 1200px;
+    background-color: transparent; 
+    
+    /* المشروع الأول مرئي، وباقي المشاريع يجب أن تكون مخفية في البداية */
+    opacity: 1; 
+    transition: opacity 0.5s ease; /* لعمل تلاشي بسيط (Fall-back) */
+}
+
+/* 💡 ملاحظة: يجب إخفاء المشاريع الأخرى باستخدام الـ JS/GSAP لاحقاً */
+/* .project-slide:not(:first-child) { opacity: 0; } */
+
+/* --- تصميم مربع الميديا (الصورة/الفيديو) --- */
+.media-box-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: #0d123d; /* لون خلفية داكن ليتناسب مع الصورة المرفقة */
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.project-media-placeholder {
+    /* هنا يمكن تنسيق الصورة/الفيديو الفعلي */
+    color: #f0f0f0;
+    text-align: center;
+}
+
+/* --- اسم المشروع في الزاوية العلوية اليسرى --- */
+.project-title-overlay {
+    position: absolute;
+    top: 50px; /* مسافة من الأعلى */
+    left: 50px; /* مسافة من اليسار */
+    color: #ffffff;
+    font-size: 3rem;
+    font-weight: 800;
+    z-index: 20; /* لضمان ظهوره فوق الميديا */
+    /* يمكنك استخدام تأثير القص هنا أيضاً */
+}

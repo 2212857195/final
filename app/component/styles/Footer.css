@@ -1,0 +1,103 @@
+/* src/components/general/Footer.css */
+
+.main-footer {
+    background :linear-gradient(to top,
+    #FFF0DE  0%,
+    #B7DDFF 100%) ; /* لون أزرق داكن جداً وأنيق */
+    color: #f0f0f0; /* لون النص فاتح */
+    padding-top: 50px;
+}
+
+.footer-content-wrapper {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px 50px 40px;
+    flex-wrap: wrap; /* لضمان التجاوب على الشاشات الصغيرة */
+}
+
+.footer-column {
+    /* كل عمود يأخذ حصة متساوية تقريباً */
+    flex: 1; 
+    min-width: 250px; /* للتحكم في الانكماش على الشاشات الصغيرة */
+    margin-bottom: 30px;
+}
+
+/* --- العناوين والرؤوس --- */
+.footer-heading {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #88c7ff; /* لون أزرق فاتح مميز */
+    margin-bottom: 20px;
+}
+
+/* --- العمود الأول (العلامة التجارية) --- */
+.footer-brand .logo-container {
+    margin-bottom: 15px;
+}
+
+.brand-slogan {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    max-width: 200px;
+    margin-bottom: 20px;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    font-size: 1.5rem;
+    color: #ffffff;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.social-icon:hover {
+    color: #B7DDFF; /* يتغير للون الأزرق المميز عند الهوفر */
+}
+
+/* --- روابط التنقل والخدمات (القوائم) --- */
+.footer-links-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-link {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1rem;
+    line-height: 2;
+    transition: color 0.3s;
+    text-shadow: 1px 1px 10px rgba(0,0,0,0.3);
+}
+
+.footer-link:hover {
+    color: #96cbfa;
+}
+
+/* --- معلومات الاتصال --- */
+.contact-info p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.contact-icon {
+    color: #B7DDFF;
+}
+
+/* --- شريط حقوق النشر --- */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.6);
+}

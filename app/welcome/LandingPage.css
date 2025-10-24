@@ -1,0 +1,26 @@
+/* LandingPage.css */
+body{
+    background-color: #fff;
+}
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+/* 1. إعداد الارتفاع الأساسي للأقسام المتفاعلة */
+.pin-section,
+.overlay-section {
+    height: 100vh;
+    width: 100%;
+    /* لضمان احتساب الـ Padding والـ Border ضمن الارتفاع */
+    box-sizing: border-box; 
+}
+
+/* 2. إعداد المكون الذي سيتم رفعه (AboutSection) */
+.overlay-section {
+    position: relative; 
+    /* GSAP سيبدأ الحركة من أسفل الشاشة ويرفعها، 
+      لذلك نعتمد على GSAP لإعداد transform: translateY(100%) في البداية.
+    */
+    z-index: 5; 
+}

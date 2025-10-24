@@ -1,0 +1,35 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+/* src/components/general/Logo.css */
+
+.logo-container {
+    /* تأكد من أن الحاوية تسمح للـ h1 بالظهور بشكل صحيح */
+    display: inline-block;
+}
+
+.logo-text {
+    
+    font-size: 1.5rem;
+    font-weight: 700; 
+    margin: 0;
+    background: linear-gradient(
+        45deg, 
+        #FFFFFF 0%,             
+        #AEC6CF 30%,             
+        #C9A98A 70%,             
+        #FFFFFF 100%          
+        
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.logo-text:hover {
+    transform: scale(1.02); /* تكبير بسيط عند المرور */
+}

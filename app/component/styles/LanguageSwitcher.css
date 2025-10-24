@@ -1,0 +1,60 @@
+/* src/components/general/LanguageSwitcher.css */
+
+.language-switcher-dropdown {
+    position: relative;
+    display: inline-block;
+    z-index: 1000; /* تأكد من ظهوره فوق العناصر الأخرى */
+}
+
+/* الأيقونات بشكل عام */
+.flag-icon {
+    font-size: 1.5rem; /* حجم العلم */
+    display: block; /* لضمان عرض الأيقونة بشكل سليم */
+}
+
+/* زر التبديل الرئيسي */
+.dropdown-toggle {
+    background: none;
+    border: 1px solid transparent;
+    padding: 5px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.dropdown-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* القائمة المنسدلة نفسها */
+.dropdown-menu {
+    position: absolute;
+    top: 100%; /* تظهر أسفل الزر */
+    right: 0;
+    min-width: 50px;
+    background-color: #ffffff;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    border-radius: 4px;
+    padding: 5px 0;
+}
+
+/* الأزرار داخل القائمة */
+.dropdown-menu button {
+    display: block;
+    width: 100%;
+    padding: 8px 10px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.2s;
+}
+
+.dropdown-menu button:hover {
+    background-color: #f1f1f1;
+}
+
+/* تمييز العلم النشط داخل القائمة */
+.dropdown-menu button.active {
+    background-color: #e0e0e0;
+}

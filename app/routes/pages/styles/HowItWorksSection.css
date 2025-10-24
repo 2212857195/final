@@ -1,0 +1,168 @@
+/* src/pages/public/sections/HowItWorksSection.css */
+
+/* --- الحاوية الرئيسية --- */
+*{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.how-it-works-container {
+    width: 100%;
+    overflow: hidden;
+    
+}
+
+.main-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    padding-top: 50px;
+    color: #333;
+}
+
+/* --- تصميم الخطوة الأولى: Submit Your Idea --- */
+
+.step-section {
+    padding: 100px 50px;
+    min-height: 90vh; /* لضمان أن كل خطوة تظهر بشكل واضح */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.step-1 {
+    /* الخلفية الثابتة: لون B7DDFF */
+    background-color: #B7DDFF; 
+    color: #ffffff; /* لون النص أبيض */
+}
+
+.step-1 .step-content {
+    /* النص يأخذ حوالي نصف المساحة */
+    flex: 1; 
+    max-width: 50%; 
+}
+
+.step-1 .step-number {
+    font-size: 8rem;
+    font-weight: 900;
+    margin: 0;
+    line-height: 1;
+}
+
+.step-1 .step-heading {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin: 10px 0 20px 0;
+}
+
+.step-1 .step-description {
+    font-size: 1.8rem;
+    line-height: 1.6;
+    font-weight: 300;
+}
+
+.animation-wrapper {
+    /* رابر الانيميشن يأخذ النصف الآخر من المساحة */
+    flex: 1;
+    max-width: 50%;
+    height: 700px; /* ارتفاع افتراضي للرابر */
+    /* background-color: rgba(255, 255, 255, 0.1); لون خفيف لرؤية الحدود */
+    border-radius: 10px;
+    position: relative;
+}
+
+.img-anim{
+    border: 5px solid rgb(225, 242, 254);
+    border-radius: 5px;
+      width: 15rem ;
+    height: 15rem;
+    position: absolute;
+     top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.img-anim:last-child{
+    width: 20rem ;
+    height: 30rem;
+ 
+}
+
+/* --- تصميم الخطوة الثانية: AI Preliminary Check --- */
+
+/* --- تصميم الخطوات 3، 4، 5: القائمة والـ Outline --- */
+
+.step-3-5-list {
+    background-color: #B7DDFF; /* خلفية ثابتة مرة أخرى */
+    color: #ffffff;
+    display: flex;
+    flex-direction: column; /* ترتيب رأسي */
+    align-items: center;
+    justify-content: flex-start;
+    padding: 80px 50px;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+}
+/* .steps-container{
+    width: 100%;
+    height: 100%;
+    position: relative;
+   
+} */
+
+.list-item {
+    width: 70%;
+    max-width: ;
+    height: 50rem;
+    padding: 30px 0;
+    text-align: left;
+    
+    border: 1px solid #ffff;
+    padding: 1rem 2rem;
+    padding-top: 2rem;
+    background-color: #B7DDFF;
+    /* position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+} */
+}
+.list-item:last-child{
+    margin-top: -11rem;
+   
+}
+
+.list-number {
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 1;
+    display: ;
+    padding-right: 1rem;
+    color: rgba(255, 255, 255, 0.8); /* لون أفتح للرقم */
+    font-weight: 600;
+}
+
+.list-heading {
+    font-size: 3rem;
+    font-weight: 600;
+    margin: 5px 0 10px 0;
+}
+
+.list-description {
+    font-size: 2rem;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 300;
+    width: 70%;
+}
+
+/* الخطوة 3: التركيز مع Outline (الذي يوضح الصورة التي أرسلتها) */
+ /* .focused-step {
+    border: 3px solid #ffffff; /* الإطار (Outline)
+    padding: 30px;
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.1); 
+}  */
+
+
+
+
+

@@ -1,0 +1,88 @@
+/* src/pages/public/sections/FAQSection.css */
+
+.faq-section-container {
+    background-color: #B7DDFF; /* اللون الأزرق الفاتح */
+    padding: 100px 50px;
+    min-height: 80vh;
+    display: flex;
+    position: relative;
+}
+
+/* --- العنوان الرئيسي FAQ --- */
+.faq-main-title {
+    font-size: 5rem;
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.9); /* أبيض شفاف قليلاً */
+    position: absolute;
+    top: 100px;
+    left: 50px;
+}
+
+/* --- حاوية قائمة الأسئلة --- */
+.faq-list-wrapper {
+    /* تبدأ القائمة بعد العنوان وتأخذ معظم عرض الصفحة */
+    margin-left: 20%; 
+    width: 70%;
+    max-width: 1000px;
+    margin-top: 50px; 
+}
+
+/* --- تنسيق عنصر السؤال/الجواب --- */
+.faq-item {
+    border-top: 1px solid rgba(255, 255, 255, 0.6); /* خط فاصل علوي */
+}
+
+/* إضافة خط فاصل سفلي لآخر عنصر */
+.faq-item:last-child {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.6); 
+}
+
+/* صف السؤال نفسه */
+.faq-question-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    cursor: pointer;
+}
+
+.faq-question-text {
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.9); /* لون النص فاتح */
+    margin: 0;
+    flex-grow: 1; 
+}
+
+/* زر التوسع (+/-) */
+.faq-toggle-button {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid rgba(255, 255, 255, 0.9); /* الإطار الأبيض */
+    border-radius: 50%; /* لجعلها دائرة */
+    color: rgba(255, 255, 255, 0.9);
+    transition: transform 0.3s;
+}
+
+/* --- محتوى الجواب (الـ Accordion) --- */
+.faq-answer-content {
+    max-height: 0; /* إخفاء المحتوى عن طريق جعل ارتفاعه صفراً */
+    overflow: hidden;
+    transition: max-height 0.4s ease-in-out, padding 0.4s ease-in-out; /* حركة سلسة */
+}
+
+/* عرض المحتوى عند فتح السؤال */
+.faq-item.open .faq-answer-content {
+    max-height: 300px; /* يجب أن يكون كبيراً بما يكفي لاحتواء أطول إجابة */
+    padding: 10px 0 20px 0;
+}
+
+.faq-answer-content p {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.8);
+    padding-left: 20px;
+    margin: 0;
+}

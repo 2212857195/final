@@ -1,0 +1,74 @@
+/* src/components/general/StatsStrip.css */
+
+.stats-strip-container {
+    /* 1. تقييد العرض الأقصى لجعله أضيق */
+    max-width: 65%; /* ❌ تم التعديل ليأخذ 65% من عرض العنصر الأب */
+    width: 100%; /* لضمان مرونته داخل الـ 65% */
+    
+    /* 2. توسيط الشريط في الصفحة */
+    margin: 30px auto; /* توسيط أفقي وإضافة مسافة علوية */
+    
+    padding: 15px 0; /* تقليل الـ Padding قليلاً */
+    
+    /* خلفية شفافة مع Gradient وبلوور (Misty/Frosted Glass Effect) */
+    background: linear-gradient(
+        90deg, 
+        rgba(255, 255, 255, 0.2) 0%, 
+        rgba(255, 255, 255, 0.7) 50%, 
+        rgba(255, 255, 255, 0.2) 100%
+    );
+    backdrop-filter: blur(8px); 
+    -webkit-backdrop-filter: blur(8px); 
+    
+    border-radius: 10px; /* تقليل الحواف قليلاً */
+    border: 1px solid rgba(255, 255, 255, 0.4); 
+}
+
+.stats-strip-content {
+    display: flex;
+    justify-content: space-around; /* توزيع الأقسام بمسافات متساوية */
+    align-items: center;
+  
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* تصميم القسم الطولي (Stat Item) */
+.stat-item {
+    display: flex;
+    flex-direction: column; /* الأقسام طولية: الرقم فوق الوصف */
+    align-items: center;
+    text-align: center;
+    padding: 10px 15px;
+    flex-grow: 1; /* لضمان توزيع متساوٍ للمسافات */
+}
+
+/* الرأس الذي يحتوي الأيقونة والقيمة */
+.stat-header {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* مسافة بين الأيقونة والرقم */
+    margin-bottom: 5px;
+}
+
+/* تصميم قيمة الإحصائية (الرقم) */
+.stat-value {
+    font-size: 1.8rem;
+    font-weight: 500; /* بولد جداً */
+    color: #333333; /* لون غامق ليكون واضحاً */
+}
+
+/* تصميم النص الوصفي تحت الرقم */
+.stat-label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #555555; /* لون رمادي خفيف */
+    margin: 0;
+    line-height: 1.2;
+}
+
+/* (اختياري) إضافة فاصل عمودي خفيف بين الأقسام لمظهر أكثر وضوحاً */
+.stat-item:not(:last-child) {
+    border-right: 1px solid rgba(0, 0, 0, 0.1);
+}
+

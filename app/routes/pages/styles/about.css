@@ -1,0 +1,33 @@
+.about-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: visible;
+  background: transparent; /* يجب أن يكون شفاف لكي يرى ما تحته */
+  pointer-events: none; /* يمكنك إزالته إذا احتجت تفاعلات */
+}
+
+/* SVG يغطي القسم بالكامل */
+.about-mask {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 9999; /* فوق كل شيء */
+  display: block;
+}
+
+/* لون "الغلاف" الذي نريد أن نرى حول الحروف */
+.mask-rect {
+  fill: rgba(255, 255, 255, 1); /* غيّري اللون حسب احتياجك (أبيض/أسود/gradient ممكن عبر <defs>) */
+}
+
+/* تحسين استجابة النص داخل الـ SVG */
+@media (max-width: 900px) {
+  .about-mask text {
+    font-size: 5rem !important;
+  }
+}

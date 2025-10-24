@@ -1,0 +1,93 @@
+/* src/components/general/Header.css */
+
+.main-header {
+    /* 1. الخلفية والشفافية */
+    background-color: transparent; 
+    color: #ffffff; /* لون النص الافتراضي أبيض */
+    
+    /* 2. التثبيت في الأعلى (Sticky) */
+    position: sticky; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    
+    /* 3. تصميم Flexbox للتوزيع (اليسار - الوسط - اليمين) */
+    display: flex;
+    justify-content: space-between; /* توزيع العناصر على طول الشريط */
+    align-items: center;
+    padding: 15px 40px; /* مسافة داخلية (Padding) */
+    
+    /* 4. طبقة الـ Z-Index (مهم لجعله فوق محتوى الصفحة) */
+    z-index: 999;
+}
+
+/* --- ترتيب الجانب الأيسر (اللوجو ومبدل اللغة) --- */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* مسافة بين اللوجو ومبدل اللغة */
+}
+
+/* --- تصميم روابط التنقل في الوسط --- */
+.header-nav {
+    flex-grow: 1; /* يسمح لها باحتلال المساحة الفارغة في الوسط */
+    display: flex;
+    justify-content: center; /* توسيط القائمة في منتصف الشريط */
+}
+
+.nav-list {
+    list-style: none; /* إزالة التنقيط الافتراضي */
+    display: flex;
+    gap: 30px; /* مسافة بين الروابط */
+    margin: 0;
+    padding: 0;
+}
+
+.nav-link {
+    /* لون الرابط والحجم الافتراضي */
+    color: #282828; 
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 300; /* خط خفيف */
+    transition: font-weight 0.2s ease; /* تأثير الانتقال */
+}
+
+.nav-link:hover {
+    /* تأثير الهوفر: يدكن الخط */
+    font-weight: 700; /* يصبح بولد (أو أغمق) */
+}
+
+/* --- الجانب الأيمن (زر الدخول) --- */
+.header-right {
+    /* لضمان تنسيق الزر بشكل صحيح */
+    display: flex;
+    align-items: center;
+}
+/* هذا هو الستايل الافتراضي (لخلفية داكنة/صورة) */
+.main-header {
+    background-color: transparent; 
+    color: #3b3b3b;
+    /* ... خصائص أخرى ... */
+    transition: background-color 0.4s ease; /* إضافة انتقال سلس للخلفية */
+}
+
+/* 💡 الستايل الذي يتم تطبيقه عند التمرير (الخلفية فاتحة) */
+.main-header.scrolled {
+    /* جعل الخلفية شبه شفافة (يمكنك اختيار لون ثابت) */
+    background-color: rgba(255, 255, 255, 0.95); 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* 💡 تغيير لون الروابط واللوجو إلى الرمادي الداكن */
+.main-header.scrolled .nav-link,
+.main-header.scrolled .logo-text { 
+    color: #333333; /* رمادي داكن */
+    /* إعادة كتابة الـ Gradient للوجو إذا كان اللون الأبيض الأصلي غير واضح */
+    /* إذا كنتِ تستخدمين الـ clip-text: يجب إعادة تعريف الـ Gradient ليكون أغمق */
+    /* يمكنك استخدام متغيرات CSS هنا */
+}
+
+.main-header.scrolled .nav-link:hover {
+   
+    color: #000000; /* أسود عند الهوفر */
+}
